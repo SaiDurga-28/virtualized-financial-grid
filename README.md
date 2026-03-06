@@ -192,7 +192,7 @@ project-root
 ├── scripts/
 │   └── generate-data.js
 ├── public/
-│   └── transactions.json
+|   └── (transactions.json generated using npm run generate-data)
 └── src/
 ├── components/
 │   └── VirtualGrid.jsx
@@ -210,6 +210,11 @@ project-root
 * Nginx
 
 ---
+
+## Demo Video
+
+A short demonstration of the virtualized grid and its features can be viewed here:
+https://drive.google.com/file/d/1PwUyoxNtV5Z3xNxv0hg11C6RKQHKrhuh/view?usp=sharing
 
 # Conclusion
 
