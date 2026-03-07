@@ -214,7 +214,7 @@ project-root
 ## Demo Video
 
 A short demonstration of the virtualized grid and its features can be viewed here:
-https://drive.google.com/file/d/1PwUyoxNtV5Z3xNxv0hg11C6RKQHKrhuh/view?usp=sharing
+https://drive.google.com/file/d/1PwUyoxNtV5Z3xNxv0hg11C6RKQHKrhuh/view?usp=drive_link
 
 # Conclusion
 
